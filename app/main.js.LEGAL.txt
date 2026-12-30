@@ -72,6 +72,7 @@ lucide-react/dist/esm/icons/key-round.js:
 lucide-react/dist/esm/icons/layers.js:
 lucide-react/dist/esm/icons/layout-grid.js:
 lucide-react/dist/esm/icons/list.js:
+lucide-react/dist/esm/icons/log-in.js:
 lucide-react/dist/esm/icons/log-out.js:
 lucide-react/dist/esm/icons/package.js:
 lucide-react/dist/esm/icons/paw-print.js:

@@ -12,6 +12,10 @@ Deutschsprachiger Handelsposten für Guild Wars 2. Die Anwendung läuft lokal im
 
 Wenn du „Schlüssel auf diesem Gerät speichern“ auswählst, liegt der Schlüssel unverschlüsselt im Browserprofil. Die Seite sendet ihn nur an die GW2-API von ArenaNet. Unter dem Accountnamen kannst du die Verbindung trennen und den gespeicherten Schlüssel entfernen. Gespeicherte Auswertungen bleiben für eine spätere Verbindung mit demselben GW2-Account erhalten.
 
+## Anmeldung
+
+Auf der Online-Version öffnet **Anmelden** oben rechts den Login für vorhandene Konten im Supabase-Projekt GW2monitor. Die Anmeldung verwendet E-Mail und Passwort. Meldest du dich erfolgreich an, findest du unter **Mein Konto** die Abmeldung. Favoriten, Alarme, Trades und der ArenaNet-Schlüssel bleiben im jeweiligen Browser gespeichert.
+
 ## Handelsposten
 
 - **Gegenstände** lassen sich nach Name und ID suchen. Die Spaltenüberschriften sortieren die Liste. Über Filter kannst du unter anderem nach Stufe, Untertyp, Preis, Marge und Nachfrage eingrenzen.

@@ -333,6 +333,21 @@ input::placeholder {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.account-login {
+  height: 40px;
+}
+.modal.account-dialog {
+  width: min(92vw, 390px);
+}
+.account-email {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+.account-email svg {
+  color: var(--gold);
+}
 .hero {
   background-image:
     linear-gradient(0deg, var(--bg) 0%, rgba(14, 18, 26, 0.46) 16%, transparent 45%),
@@ -1346,6 +1361,14 @@ body:has(dialog[open]) {
   }
 }
 @media (max-width: 570px) {
+  .account-login {
+    height: 33px;
+    padding-inline: 9px;
+    font-size: 12px;
+  }
+  .account-login svg.lucide {
+    width: 15px;
+  }
   .top .shell {
     padding-top: 7px;
   }
@@ -1526,17 +1549,22 @@ body:has(dialog[open]) {
   .brand img {
     width: 25px;
   }
-  .api svg {
-    display: none;
-  }
   .api {
     padding-inline: 7px;
+  }
+  .account-login svg.lucide {
+    display: none;
   }
   .top nav {
     gap: 10px;
   }
   .top nav button {
     font-size: 11px;
+  }
+}
+@media (max-width: 450px) {
+  .user-area .api span {
+    display: none;
   }
 }
 

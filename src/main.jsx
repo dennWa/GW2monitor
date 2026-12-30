@@ -34,6 +34,7 @@ import Market from './Market'
 import Trades from './Trades'
 import Recipes from './Recipes'
 import Inventory from './Inventory'
+import AccountLogin from './AccountLogin'
 import './style.css'
 
 const pages = [
@@ -362,10 +363,16 @@ function App({ session, initialMarket, archive, storageError }) {
               {unread && <i />}
             </button>
             <span className="divider" />
-            <button className="button primary api" onClick={connect}>
+            <button
+              className="button api"
+              onClick={connect}
+              title={profile?.name || 'API verbinden'}
+              aria-label={profile?.name || 'API verbinden'}
+            >
               {profile ? <UserRound /> : <KeyRound />}
               <span>{profile?.name || 'API verbinden'}</span>
             </button>
+            <AccountLogin />
           </div>
         </div>
       </header>

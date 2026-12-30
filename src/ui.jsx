@@ -155,7 +155,7 @@ export function Item({ id, sub, compact = false, count, slot }) {
   )
 }
 
-export function Modal({ title, close, children, wide = false }) {
+export function Modal({ title, close, children, wide = false, className = '' }) {
   const ref = useRef()
   useEffect(() => {
     const dialog = ref.current
@@ -164,7 +164,7 @@ export function Modal({ title, close, children, wide = false }) {
   }, [])
   return (
     <dialog
-      className={'modal' + (wide ? ' wide' : '')}
+      className={['modal', wide && 'wide', className].filter(Boolean).join(' ')}
       ref={ref}
       onCancel={close}
       aria-label={title}
